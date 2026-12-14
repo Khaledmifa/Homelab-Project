@@ -1,0 +1,8 @@
+adhan-tv/config.json
+adhan-tv/cache.json
+adhan-tv/media/*.mp3
+adhan-tv/media/*.mp4
+adhan-tv/venv/
+**/__pycache__/
+*.pyc
+*.bak

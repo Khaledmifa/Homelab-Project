@@ -1,0 +1,28 @@
+{
+  "tv_ip": "192.168.0.100",
+  "tv_fallback_ip": "192.168.0.101",
+  "tv_mac": "AA:BB:CC:DD:EE:01",
+  "tv_wifi_mac": "AA:BB:CC:DD:EE:02",
+  "tv_adb_port": 5555,
+  "scheduler_enabled": true,
+  "wake_before_seconds": 300,
+  "post_adhan_wait_seconds": 30,
+  "sleep_after_if_was_off": true,
+  "play_if_tv_already_on": true,
+  "play_adhan_audio": false,
+  "source": "mawaqit",
+  "mawaqit_slug": "your-mosque-slug",
+  "latitude": "52.520000",
+  "longitude": "13.405000",
+  "aladhan_city": "Berlin",
+  "aladhan_country": "Germany",
+  "aladhan_method": 13,
+  "enabled_prayers": [
+    "Fajr",
+    "Dhuhr",
+    "Asr",
+    "Maghrib",
+    "Isha"
+  ],
+  "timezone": "Europe/Berlin"
+}

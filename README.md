@@ -11,6 +11,7 @@ A collection of self-hosted services built on top of **Proxmox VE 9.2.3**, runni
 | 01 | [Proxmox + Nextcloud](./01-proxmox-nextcloud/) | Self-hosted cloud storage via Nextcloud AIO inside a Privileged LXC, using external NTFS drives for data |
 | 02 | [Proxmox + Pi-hole](./02-proxmox-pihole/) | Network-wide DNS ad-blocker running in a dedicated Debian LXC container |
 | 03 | [Proxmox + Media Server](./03-proxmox-mediaserver/) | Jellyfin media server in LXC, scanning external drives and streaming to Sony TV via DLNA |
+| 04 | [Proxmox + Philips Adhan TV](./04-proxmox-philips-adhan-tv/) | Automated Mawaqit prayer-time sync, smart Wake-on-LAN/sleep controller (`adhan-tv` LXC), and Philips Android TV (`UrTV`) setup |
 
 ---
 
